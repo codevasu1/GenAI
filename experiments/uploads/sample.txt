@@ -1,0 +1,61 @@
+Artificial intelligence (AI) enables computers to perform tasks that typically require human intelligence.
+AI systems can understand language and recognize patterns.
+They can help solve complex problems.
+AI tools support learning and creativity.
+They can help people work more efficiently.
+AI is used in healthcare and education.
+It also supports transportation and entertainment.
+Responsible development aims to make AI useful.
+AI should be fair, safe, and reliable.
+AI systems should respect people's privacy.
+Responsible AI development also requires careful planning and ongoing evaluation. Developers should test systems with diverse data to identify bias, explain important decisions in clear terms, and protect information from unauthorized access. Human oversight can help ensure that AI is used appropriately, especially in high-impact areas such as healthcare and education. Regular monitoring and updates can address errors as they arise, while input from affected communities helps make these tools more accessible, trustworthy, and useful to everyone.
+AI can assist people with routine tasks.
+It can organize information quickly.
+AI can summarize long documents.
+It can help users explore new ideas.
+Some tools can translate between languages.
+Other tools can describe images.
+AI can support accessible communication.
+It can offer suggestions for writing.
+People should review AI-generated content.
+AI systems can make mistakes.
+Careful testing can reveal limitations.
+Clear guidance helps users understand a tool.
+Organizations should define appropriate uses.
+They should also explain important risks.
+Personal information should be handled carefully.
+Only necessary data should be collected.
+Data should be stored securely.
+Access should be limited to authorized people.
+Users should know how their data is used.
+Systems should be checked for unfair outcomes.
+Testing should include varied examples.
+Feedback can help uncover overlooked issues.
+Developers can improve systems over time.
+Updates should be documented clearly.
+People need ways to report problems.
+Human review matters for consequential decisions.
+AI should not replace needed professional judgment.
+Users should be able to question outcomes.
+Accessible design benefits many communities.
+Simple instructions can reduce confusion.
+AI can help students practice skills.
+Teachers can guide how these tools are used.
+Healthcare teams can use AI as one source of information.
+Qualified clinicians remain responsible for care.
+Public services should be transparent about AI use.
+Employees should receive training on relevant tools.
+Organizations should assess impacts before deployment.
+They should consider who may be affected.
+Good evaluation includes real-world conditions.
+Monitoring can detect changes in performance.
+Unexpected results should be investigated.
+Systems may need adjustment or removal.
+Environmental costs are worth considering.
+Efficient designs can reduce resource use.
+Collaboration can strengthen responsible practices.
+Independent review can provide useful perspectives.
+Standards can encourage consistent safeguards.
+People should retain meaningful choices.
+Trust depends on accountability and openness.
+Responsible AI works best when it serves people.

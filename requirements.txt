@@ -11,3 +11,4 @@ pypdf
 beautifulsoup4
 langchain-text-splitters
 langchain-chroma
+langchain-docling
